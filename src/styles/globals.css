@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+@layer base {
+    html,
+    body,
+    #root {
+        @apply h-full w-full;
+    }
+    body {
+        @apply m-0 overflow-hidden;
+    }
+}
