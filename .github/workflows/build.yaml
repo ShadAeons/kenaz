@@ -32,7 +32,7 @@ jobs:
         runs-on: ubuntu-latest
         environment:
             name: github-pages
-            url: ${{ steps.development.outputs.page_url }}
+            url: ${{ steps.deployment.outputs.page_url }}
         steps:
             - uses: actions/configure-pages@v5
             - uses: actions/upload-pages-artifact@v4
